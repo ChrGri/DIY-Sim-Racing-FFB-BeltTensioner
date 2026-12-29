@@ -22,7 +22,7 @@ Most core components are intentionally shared with the [DIY Sim Racing FFB Pedal
 | **ESP32-S3** | ESP32-S3 DevKitC-1 (for V6) or Waveshare ESP32-S3 Zero (for V7) | 1 | [Amazon*](https://amzn.to/4pjNnjq) | [AliExpress*](https://s.click.aliexpress.com/e/_c3IpHQ4P) |
 | **Integrated Servo Motor** | StepperOnline iSV57T-130S (130W, short shaft preferred) or iSV57T-180S (180W) | 1 | [StepperOnline (130S)*](https://www.omc-stepperonline.com/de/nema-23-integrierter-easy-servo-motor-130w-3000rpm-0-45nm-63-73oz-in-20-50vdc-buerstenloser-dc-servomotor-kurze-welle-isv57t-130s?tracking=6721c5865911c) / [StepperOnline (180S)*](https://www.omc-stepperonline.com/de/nema-23-integrierter-easy-servo-motor-180w-3000rpm-0-6nm-84-98oz-in-20-50vdc-servomotor-kurze-welle-isv57t-180s?tracking=6721c5865911c) | [Hardware Kit*](https://www.omc-stepperonline.com/de/hardware-paket-fuer-diy-aktivpedal-von-chris-empfohlen-von-l-atelier-mit-isv57t-130s-lkn60-23dl060-060-st-rc07-act-pdl?tracking=6721c5865911c) |
 | **RS232 Transceiver** | SP2323 / SP3232 / MAX3232 (20×16 or SOP-16) for Modbus telemetry | 1 | [Amazon*](https://amzn.to/4e1xEBK) | [AliExpress*](https://s.click.aliexpress.com/e/_c3BQLhi9) |
-| **10 kΩ Resistor** | 1/4 W through-hole, pull-up (R3) on the SP3232 module, see [why](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal-Mechanical-Design/blob/main/Soldering_V8/SP3232_PullUp.md) | 1 | [Amazon (resistor set)*](https://www.amazon.de/dp/B07VDWSQBH?&linkCode=ll2&tag=chris0f25-21&linkId=0c478323327905f4cc1330d1913ee50f&gaOptInStatus=true&ref_=as_li_ss_tl) | – |
+| **10 kΩ Resistor** | 1/4 W through-hole (included in the linked set), pull-up (R3) on the SP3232 module, see [why](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal-Mechanical-Design/blob/main/Soldering_V8/SP3232_PullUp.md) | 1 | [Amazon (resistor set)*](https://www.amazon.de/dp/B07VDWSQBH?&linkCode=ll2&tag=chris0f25-21&linkId=0c478323327905f4cc1330d1913ee50f&gaOptInStatus=true&ref_=as_li_ss_tl) | – |
 | **Schottky Diode** | SR5100 Schottky diode (reverse-polarity & inductive kickback protection) | 1 | [Amazon*](https://amzn.to/3CmN8jR) | [AliExpress*](https://s.click.aliexpress.com/e/_DdrrsrJ) |
 | **DC Power Supply (PSU)** | 36V or 48V DC Power Supply (e.g. MeanWell LRS-350-36, ~9.7A) | 1 | [StepperOnline*](https://www.omc-stepperonline.com/de/lrs-350-36-mean-well-350w-36vdc-9-7a-115-230vac-geschlossenes-schaltnetzteil-lrs-350-36?tracking=6721c5865911c) | [MeanWell Official](https://www.meanwell.com/) |
 | **Servo Debug Port Cable** | 5-Pin female connector for iSV57 tuning/Modbus port | 1 | [Amazon*](https://amzn.to/4uXvVTZ) | [AliExpress*](https://s.click.aliexpress.com/e/_oCbioHZ) |
@@ -56,7 +56,7 @@ For the **ControlBoard V7 / V6**, assembly for the belt tensioner is substantial
 
 | Component | Description / Specification | Qty | Primary Link | Secondary Link |
 | :--- | :--- | :---: | :--- | :--- |
-| **KK60 Linear Rail** | KK60 series linear module with ballscrew (10mm pitch, 60–150mm stroke) | 1 | [StepperOnline (LKN60)*](https://www.omc-stepperonline.com/de/lkn60-kk-serie-kugelgewindetrieb-linearmodul-maximale-horizontale-vertikale-nutzlast-30kg-10kg-hub-60mm-lkn60-23dl050-060?tracking=6721c5865911c) | [JLCMC JKK60](https://jlcmc.com/product/s/B16/BQD-JKK60/steel-linear-module-kk60-series#selection-tab) |
+| **KK60 Linear Rail** | KK60 series linear module with ballscrew. LKN60: 5 mm pitch, 60 mm stroke. JKK60: 5 or 10 mm pitch, e.g. 150 mm stroke. [Set the pitch](Firmware_Flashing.md) in the firmware (default 10 mm) | 1 | [StepperOnline (LKN60)*](https://www.omc-stepperonline.com/de/lkn60-kk-serie-kugelgewindetrieb-linearmodul-maximale-horizontale-vertikale-nutzlast-30kg-10kg-hub-60mm-lkn60-23dl050-060?tracking=6721c5865911c) | [JLCMC JKK60](https://jlcmc.com/product/s/B16/BQD-JKK60/steel-linear-module-kk60-series#selection-tab) |
 | **8mm to 8mm Shaft Coupler** | Flexible jaw/beam coupler (D25 L30) connecting servo shaft (8mm) to ballscrew (8mm) | 1 | [Amazon*](https://amzn.to/4qbL1CH) | [AliExpress*](https://s.click.aliexpress.com/e/_c3kPwW8h) |
 | **3060 Adapter Plate** | 3D printed plate adapting KK60 rail hole pattern to 3060 extrusion | 1 | [STL Model (JKK60_to_3060_adapter.stl)](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal-Mechanical-Design/blob/main/MechanicalDesign_11_20215/Build/STL/3060_adapter/JKK60_to_3060_adapter.stl) | - |
 | **Lower Load Cell Arm Adapter** | 3D printed carriage sled adapter for belt strap anchor | 1 | [STL Model (8mmLowerAdapter_v3.stl)](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal-Mechanical-Design/blob/main/MechanicalDesign_11_20215/Build/STL/LowerLoadcellArmAdapter/8mmLowerAdapter_v3.stl) | - |
@@ -107,8 +107,7 @@ Prices as of **29 December 2026**, in euros. Packs often contain more parts than
 | Signal wire AWG 30 | 1 | ≈ 5.00 € | 5.00 € | 5.00 € |
 | *Subtotal electronics* | | | *148.98 €* | *232.44 €* |
 | **Mechanics and belt** | | | | |
-| Linear module LKN60, 60 mm stroke | 1 | 88.61 € | 88.61 € | – |
-| Linear module JKK60, 150 mm stroke | 1 | 66.85 € | – | 133.70 € |
+| Linear module LKN60, 60 mm stroke | 1 | 88.61 € | 88.61 € | 177.22 € |
 | Shaft coupler 8 mm to 8 mm | 1 | ≈ 7.96 € | 7.96 € | 15.92 € |
 | 3060 profile, 400 mm | 1 | ≈ 9.17 € | 9.17 € | – |
 | 2040 V-slot profile, 400 mm | 1 | 5.00 € | – | 10.00 € |
@@ -118,7 +117,7 @@ Prices as of **29 December 2026**, in euros. Packs often contain more parts than
 | M12 threaded rod, 150 mm | 1 | 7.69 € | – | 7.69 € |
 | Soft tie-down loops | 2 | ≈ 6.71 € | 6.71 € | 6.71 € |
 | Sim racing harness | 1 | open | open | open |
-| *Subtotal mechanics and belt* | | | *112.45 €* | *212.04 €* |
+| *Subtotal mechanics and belt* | | | *112.45 €* | *255.56 €* |
 | **Fasteners** | | | | |
 | M4×16 screws | 25 | ≈ 11.00 € | 11.00 € | – |
 | M5×20 screws | 25 | ≈ 11.00 € | 11.00 € | 11.00 € |
@@ -135,11 +134,11 @@ Prices as of **29 December 2026**, in euros. Packs often contain more parts than
 | M3 screw and nut set | set | ≈ 9.99 € | – | 9.99 € |
 | M3 heat-set inserts | 100 | ≈ 8.99 € | – | 8.99 € |
 | *Subtotal fasteners* | | | *53.19 €* | *99.48 €* |
-| **Total without open items** | | | **≈ 315 €** | **≈ 544 €** |
+| **Total without open items** | | | **≈ 315 €** | **≈ 587 €** |
 
 > [!NOTE]
 > * **≈** marks an estimate based on comparable offers or the pedal BOM. **Open** items have no reliable price yet and are not part of the total.
-> * Amazon prices come from search results and can differ from the live price. The JKK60 price is converted from 71.38 USD.
+> * Amazon prices come from search results and can differ from the live price.
 > * **Not included:** shipping, customs and any VAT added at checkout, printing filament, and tools.
 > * **Dual:** the M5×10 screws come with the linked corner brackets. The screws for the linear modules and belt adapters are not included, because their length depends on the module.
 > * **ControlBoard V7 / V6** also need the Schottky diode (≈ 8 €) and the XT30 connector (≈ 10 €).

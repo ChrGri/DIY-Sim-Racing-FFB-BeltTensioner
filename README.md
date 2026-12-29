@@ -78,7 +78,7 @@ Pinouts for every board are listed in the [Developer & Hardware Guide](docs/Deve
 
 The reference mechanical design is a **dual channel** belt tensioner with one active actuator per shoulder belt:
 
-* **Two JKK60 linear modules** with **iSV57T-130S servos**, mirrored left and right on a vertical 2040 spine that mounts to the rig behind the seat.
+* **Two LKN60 linear modules** (5 mm pitch, 60 mm stroke) with **iSV57T-130S servos**, mirrored left and right on a vertical 2040 spine that mounts to the rig behind the seat.
 * **Belt rollers** on a 2020 crossbar guide both belts over the shoulders down to the carriages.
 * **MeanWell LRS-350** power supply between the rails.
 * **3D printed four-part housing** with hexagonal vents, belt slots and screwed joints, designed for a 256 mm print bed.

@@ -117,15 +117,15 @@ Build both rollers on the bench:
 
 ## Step 6 — Linear Modules on the Upper Back Plates
 
-<img src="media/build/step05.png" alt="Step 6: upper back plates with JKK60 linear modules" width="49%"> <img src="media/build/step05b.png" alt="Step 6: upper back plate exploded view" width="49%">
+<img src="media/build/step05.png" alt="Step 6: upper back plates with linear modules" width="49%"> <img src="media/build/step05b.png" alt="Step 6: upper back plate exploded view" width="49%">
 
 | Parts | Qty |
 | :--- | :---: |
 | `Rueckplatte_oben_links` / `_rechts` (printed, inserts fitted) | 1 + 1 |
-| JKK60 linear module, 10 mm pitch, 150 mm stroke | 2 |
+| LKN60 linear module, 5 mm pitch, 60 mm stroke | 2 |
 | M5×16 + T-nut | 8 |
 
-1. Screw one JKK60 module to each upper back plate with M4 screws. The rails face **forward**, and the modules are mirrored left and right.
+1. Screw one linear module to each upper back plate with M4 screws. The rails face **forward**, and the modules are mirrored left and right.
 2. Mount both plates to the **back** of the 2040: four T-nuts per plate in the back slots, four M5×16 screws each (right picture, module hidden). The modules then sit beside the spine at about ±110 mm.
 
 ---

@@ -30,7 +30,7 @@ The housing parts are designed for a **256 × 256 mm** print bed. The largest pa
 * **Crossbar:** a 2020 V-slot profile (400 mm) on top of the spine, fixed with two corner brackets.
 * **Belt rollers:** two rollers on the front top edge of the 2020, each held by two `RollerAdapter` parts (one on each side of the roller).
 * **Seat distance holders:** two `SeatDistanceHolder` at the ends of the 2020. A M8×100 bolt with an M8 bolt damper rests against the seat back.
-* **Actuators:** two JKK60 linear modules (10 mm pitch, 150 mm stroke), mirrored left/right at ±110 mm. The rails face forward. Each module carries an iSV57T servo at the bottom, with the connectors pointing inwards.
+* **Actuators:** two LKN60 linear modules (5 mm pitch, 60 mm stroke), mirrored left/right at ±110 mm. The rails face forward. Each module carries an iSV57T servo at the bottom, with the connectors pointing inwards.
 * **Belt attachment:** a `BeltToJkkAdapter` on each carriage with an M8×40 bolt and a printed 15 mm spacer (`Distanzhuelse_M8_15mm`, Ø 16 mm with a Ø 20 mm collar at the outer end). The spacer runs through a slot in the housing front. The belt loop sits on it between the housing and the collar, and the collar keeps the loop from sliding off.
 * **Power supply:** a MeanWell LRS-350 mounted between the rails with two `Lrs350To2040Adapter`, terminals facing down.
 * **Control boards:** two ControlBoards V8 (one per actuator) below the PSU, on the printed `PCB_Halter` on the front of the 2040. The boards stand vertically and are turned 25° about the vertical axis. The screw terminals face outwards toward the servo ports, which leaves room for the servo plugs.
@@ -41,7 +41,7 @@ The housing parts are designed for a **256 × 256 mm** print bed. The largest pa
 
 The electronics sit on back plates mounted to the spine. A four-part hood slides on from the front and is screwed to the plates and to itself.
 
-* **Upper back plates (2×):** extended versions of the JKK60 rail adapters. The linear modules are mounted on them, and they carry 7 M3 heat-set inserts each for the hood.
+* **Upper back plates (2×):** extended versions of the KK60 rail adapters. The linear modules are mounted on them, and they carry 7 M3 heat-set inserts each for the hood.
 * **Lower back plates (2×):** mounted to the back of the 2040 between the servos. Each carries one M3 insert for the hood bottom.
 * **Hood (4×):** 3 mm wall, R5 fillets on the long edges, hexagonal vents across the front, belt slots covering the full carriage stroke, and a cable cutout at the bottom. Internal tabs join neighbouring segments with M3 screws and nuts. Both upper side walls carry an engraved [SimRacing Science](https://www.youtube.com/@SimRacingScience) logo (0.8 mm deep).
 
@@ -103,11 +103,14 @@ All files are in [`cad/stl/`](../cad/stl/), unless noted otherwise.
 
 | Component | Qty | Link |
 | :--- | :---: | :--- |
-| JKK60 linear module, 10 mm pitch, 150 mm stroke (`JKK60-10-P-150-A1-F4-M`) | 2 | [JLCMC](https://jlcmc.com/product/s/B16/BQD-JKK60/steel-linear-module-kk60-series#selection-tab) |
+| LKN60 linear module, 5 mm pitch, 60 mm stroke (`LKN60-23DL050-060`) | 2 | [StepperOnline*](https://www.omc-stepperonline.com/de/lkn60-kk-serie-kugelgewindetrieb-linearmodul-maximale-horizontale-vertikale-nutzlast-30kg-10kg-hub-60mm-lkn60-23dl050-060?tracking=6721c5865911c) |
 | StepperOnline iSV57T-130S integrated servo | 2 | [StepperOnline*](https://www.omc-stepperonline.com/de/nema-23-integrierter-easy-servo-motor-130w-3000rpm-0-45nm-63-73oz-in-20-50vdc-buerstenloser-dc-servomotor-kurze-welle-isv57t-130s?tracking=6721c5865911c) |
 | 8 mm to 8 mm shaft coupler | 2 | [Amazon*](https://amzn.to/4qbL1CH) / [AliExpress*](https://s.click.aliexpress.com/e/_c3kPwW8h) |
 | MeanWell LRS-350, **36 V or 48 V** variant (see note) | 1 | [StepperOnline (36 V)*](https://www.omc-stepperonline.com/de/lrs-350-36-mean-well-350w-36vdc-9-7a-115-230vac-geschlossenes-schaltnetzteil-lrs-350-36?tracking=6721c5865911c) |
 | ControlBoard (one per actuator, see [Supported Controller Boards](../README.md#-supported-controller-boards)) | 2 | see [BOM](BOM.md) |
+
+> [!IMPORTANT]
+> The **LKN60** has a **5 mm** spindle pitch, but the firmware default is 10 mm. Set the pitch to 5 mm and the working range to less than 60 mm for both axes (`SET_PITCH 1 5`, `SET_PITCH 2 5`, `SET_RANGE`, or in the SimHub plugin) before the first use. See the [Firmware Flashing Guide](Firmware_Flashing.md). Its rated maximum speed is 250 mm/s.
 
 > [!NOTE]
 > The CAD model uses the LRS-350-**24** STEP file. All LRS-350 variants share the same 215 × 115 × 30 mm housing and mounting holes, so use the **LRS-350-36** (or LRS-350-48) recommended in the [BOM](BOM.md) for the iSV57 servos.
