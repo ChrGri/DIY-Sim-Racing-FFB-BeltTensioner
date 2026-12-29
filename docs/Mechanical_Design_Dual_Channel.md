@@ -49,7 +49,7 @@ The electronics sit on back plates mounted to the spine. A four-part hood slides
 
 ## 🖨️ Printed Parts
 
-All files are in [`cad/stl/`](../cad/stl/).
+All files are in [`cad/stl/`](../cad/stl/), unless noted otherwise.
 
 | Part | File | Qty |
 | :--- | :--- | :---: |
@@ -72,6 +72,7 @@ All files are in [`cad/stl/`](../cad/stl/).
 | Seat distance holder | `SeatDistanceHolder_2x.3mf` | 2 |
 | ControlBoard holder | `PCB_Halter_1x.3mf` | 1 |
 | Belt spacer M8, 15 mm | `Distanzhuelse_M8_15mm_2x.3mf` | 2 |
+| M8 bolt damper | [`M8_bolt_damper.step`](../cad/models/M8_bolt_damper.step) (in `cad/models/`) | 2 |
 
 > [!TIP]
 > The parts are exported in their installed orientation. Rotate them onto a flat face in the slicer. Print the hood segments front-face down so the hexagonal vents need no supports. Print the ControlBoard holder on its flat back (the side that rests on the 2040). It needs no supports in that orientation. Print the belt spacers standing on their collar.
@@ -80,60 +81,65 @@ All files are in [`cad/stl/`](../cad/stl/).
 
 ## 🔩 Purchased Parts
 
+> 💶 Prices of all parts: see [Expected Costs](BOM.md#-5-expected-costs) in the BOM.
+
+> ℹ️ **Affiliate Disclosure:**  
+> Links marked with an asterisk `*` are affiliate links. As an Amazon Associate I earn from qualifying purchases. The price stays the same for you, and you support the further development of the project. Thank you!
+
 ### Frame & Mounting
 
-| Component | Qty |
-| :--- | :---: |
-| 2040 V-slot profile, 400 mm | 2 |
-| 2020 V-slot profile, 400 mm | 1 |
-| 2020 corner bracket | 2 |
-| M12 threaded rod (~150 mm) with nuts | 1 |
-| Ball bearing 625-2Z (5 × 16 × 5 mm), two per roller | 4 |
-| M5×20 cylinder head screw, roller axles | 4 |
-| M8×100 cylinder head screw | 2 |
-| M8 bolt damper (rubber bumper) | 2 |
+| Component | Qty | Link |
+| :--- | :---: | :--- |
+| 2040 V-slot profile, 400 mm | 2 | [Amazon*](https://www.amazon.de/dp/B09GFXK3T3?&linkCode=ll2&tag=chris0f25-21&linkId=c54267d0dc0399c2c123e6e85d0ac815&gaOptInStatus=true&ref_=as_li_ss_tl) |
+| 2020 V-slot profile, 400 mm | 1 | [Amazon*](https://www.amazon.de/dp/B0B7RT91V7?linkCode=ll2&tag=chris0f25-21) |
+| 2020 corner bracket | 2 | [Amazon*](https://www.amazon.de/dp/B0B2QVDGHZ?linkCode=ll2&tag=chris0f25-21) |
+| M12 threaded rod (~150 mm) with nuts | 1 | [Rod: Amazon*](https://www.amazon.de/dp/B09LCLYY25?linkCode=ll2&tag=chris0f25-21) / [Nuts: Amazon*](https://www.amazon.de/dp/B084RDMTS8?linkCode=ll2&tag=chris0f25-21) |
+| Ball bearing 625-2Z (5 × 16 × 5 mm), two per roller | 4 | [Amazon*](https://www.amazon.de/dp/B08XLXJ6R6?linkCode=ll2&tag=chris0f25-21) |
+| M5×20 cylinder head screw, roller axles | 4 | [Amazon*](https://amzn.to/4j8jHD6) / [AliExpress*](https://s.click.aliexpress.com/e/_c41gbyuD) |
+| M8×100 cylinder head screw | 2 | [Amazon*](https://www.amazon.de/dp/B07NNXMM58?linkCode=ll2&tag=chris0f25-21) |
+| Rubber cap 8 mm (optional, instead of the printed M8 bolt damper) | 2 | [Amazon*](https://www.amazon.de/dp/B093C7HZ44?&linkCode=ll2&tag=chris0f25-21&linkId=c4dcf7ae50ef304e9f04cfc71afb7888&gaOptInStatus=true&ref_=as_li_ss_tl) |
 
 ### Actuators & Power
 
-| Component | Qty |
-| :--- | :---: |
-| JKK60 linear module, 10 mm pitch, 150 mm stroke (`JKK60-10-P-150-A1-F4-M`) | 2 |
-| StepperOnline iSV57T-130S integrated servo | 2 |
-| 8 mm to 8 mm shaft coupler | 2 |
-| MeanWell LRS-350, **36 V or 48 V** variant (see note) | 1 |
-| ControlBoard (one per actuator, see [Supported Controller Boards](../README.md#-supported-controller-boards)) | 2 |
+| Component | Qty | Link |
+| :--- | :---: | :--- |
+| JKK60 linear module, 10 mm pitch, 150 mm stroke (`JKK60-10-P-150-A1-F4-M`) | 2 | [JLCMC](https://jlcmc.com/product/s/B16/BQD-JKK60/steel-linear-module-kk60-series#selection-tab) |
+| StepperOnline iSV57T-130S integrated servo | 2 | [StepperOnline*](https://www.omc-stepperonline.com/de/nema-23-integrierter-easy-servo-motor-130w-3000rpm-0-45nm-63-73oz-in-20-50vdc-buerstenloser-dc-servomotor-kurze-welle-isv57t-130s?tracking=6721c5865911c) |
+| 8 mm to 8 mm shaft coupler | 2 | [Amazon*](https://amzn.to/4qbL1CH) / [AliExpress*](https://s.click.aliexpress.com/e/_c3kPwW8h) |
+| MeanWell LRS-350, **36 V or 48 V** variant (see note) | 1 | [StepperOnline (36 V)*](https://www.omc-stepperonline.com/de/lrs-350-36-mean-well-350w-36vdc-9-7a-115-230vac-geschlossenes-schaltnetzteil-lrs-350-36?tracking=6721c5865911c) |
+| ControlBoard (one per actuator, see [Supported Controller Boards](../README.md#-supported-controller-boards)) | 2 | see [BOM](BOM.md) |
 
 > [!NOTE]
 > The CAD model uses the LRS-350-**24** STEP file. All LRS-350 variants share the same 215 × 115 × 30 mm housing and mounting holes, so use the **LRS-350-36** (or LRS-350-48) recommended in the [BOM](BOM.md) for the iSV57 servos.
 
 ### Belt Attachment
 
-| Component | Qty |
-| :--- | :---: |
-| M8×40 cylinder head screw | 2 |
-| Soft tie-down loop (20 cm) | 2 |
+| Component | Qty | Link |
+| :--- | :---: | :--- |
+| M8×40 cylinder head screw | 2 | [Amazon*](https://www.amazon.de/dp/B007QL8GQG?linkCode=ll2&tag=chris0f25-21) |
+| Soft tie-down loop (20 cm) | 2 | [Amazon*](https://amzn.to/46AaihW) / [AliExpress*](https://s.click.aliexpress.com/e/_c2QzvU9v) |
 
 ### Housing Fasteners
 
-| Component | Qty | Use |
-| :--- | :---: | :--- |
-| M3 heat-set insert (for Ø 4.2 mm holes) | 20 | 14 in the upper back plates, 2 in the lower back plates, 4 in the ControlBoard holder |
-| M3 cylinder head screw | 16 | Hood to back plates |
-| M3×6 cylinder head screw | 4 | ControlBoards to their holder |
-| M3 screw + nut | 10 | Hood segments to each other |
+| Component | Qty | Use | Link |
+| :--- | :---: | :--- | :--- |
+| M3 heat-set insert (for Ø 4.2 mm holes) | 20 | 14 in the upper back plates, 2 in the lower back plates, 4 in the ControlBoard holder | [Amazon*](https://www.amazon.de/dp/B09TNK8GD6?linkCode=ll2&tag=chris0f25-21) |
+| M3 cylinder head screw | 16 | Hood to back plates | [Amazon*](https://www.amazon.de/dp/B0H3NF5WDY?th=1&linkCode=ll2&tag=chris0f25-21&linkId=6922f3ab4471f6863f316267bbff2fac&gaOptInStatus=true&ref_=as_li_ss_tl) |
+| M3×6 cylinder head screw | 4 | ControlBoards to their holder | [Amazon*](https://www.amazon.de/dp/B0H3NF5WDY?th=1&linkCode=ll2&tag=chris0f25-21&linkId=6922f3ab4471f6863f316267bbff2fac&gaOptInStatus=true&ref_=as_li_ss_tl) |
+| M3 screw + nut | 10 | Hood segments to each other | [Amazon*](https://www.amazon.de/dp/B0H3NF5WDY?th=1&linkCode=ll2&tag=chris0f25-21&linkId=6922f3ab4471f6863f316267bbff2fac&gaOptInStatus=true&ref_=as_li_ss_tl) |
 
 ### Profile Fasteners
 
 All printed parts are screwed into the profile slots with M5 cylinder head screws (DIN 912) and M5 T-nuts for 20-series slots. The lengths below are modelled in the CAD assembly.
 
-| Component | Qty | Use |
-| :--- | :---: | :--- |
-| M5 T-nut (20-series slot) | 42 | One per M5 screw below |
-| M5×10 | 4 | Corner brackets (2020 to 2040) |
-| M5×12 | 16 | `4020_connector` (4), lower back plates (4), PSU adapters into the 2040 side slots (4), ControlBoard holder (4) |
-| M5×16 | 18 | Roller adapters (8), seat distance holders (2), upper back plates (8) |
-| M5×20 | 4 | 2040 holder (`BeltTensionerAdapter`) |
-| M4×10 | 4 | PSU adapters to the power supply |
+| Component | Qty | Use | Link |
+| :--- | :---: | :--- | :--- |
+| M5 T-nut (20-series slot) | 42 | One per M5 screw below | [Amazon*](https://www.amazon.de/dp/B09NJGQTD5?linkCode=ll2&tag=chris0f25-21) |
+| M5×10 | 4 | Corner brackets (2020 to 2040) | [Amazon*](https://www.amazon.de/dp/B07KXVJH16?linkCode=ll2&tag=chris0f25-21) |
+| M5×12 | 16 | `4020_connector` (4), lower back plates (4), PSU adapters into the 2040 side slots (4), ControlBoard holder (4) | [Amazon*](https://www.amazon.de/dp/B07YW6CXKS?linkCode=ll2&tag=chris0f25-21) / [AliExpress*](https://s.click.aliexpress.com/e/_c41gbyuD) |
+| M5×16 | 18 | Roller adapters (8), seat distance holders (2), upper back plates (8) | [Amazon*](https://www.amazon.de/dp/B07KXT12FY?linkCode=ll2&tag=chris0f25-21) |
+| M5×20 | 4 | 2040 holder (`BeltTensionerAdapter`) | [Amazon*](https://amzn.to/4j8jHD6) / [AliExpress*](https://s.click.aliexpress.com/e/_c41gbyuD) |
+| M4×10 | 4 | PSU adapters to the power supply | [Amazon*](https://www.amazon.de/dp/B07F9YRFHD?linkCode=ll2&tag=chris0f25-21) |
 
 > [!NOTE]
 > The linear modules are fastened to the upper back plates with M4 screws, and the belt adapters to the carriages with M5 screws; choose those lengths to suit the module. Because the belt adapter is 31 mm deep, the four M5 screws between `BeltToJkkAdapter` and carriage are 11 mm longer than with the original 20 mm adapter.

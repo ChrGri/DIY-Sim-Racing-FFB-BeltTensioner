@@ -10,7 +10,7 @@ Most core components are intentionally shared with the [DIY Sim Racing FFB Pedal
 ---
 
 > ℹ️ **Affiliate Disclosure:**  
-> Some links in this document are affiliate links (marked with an asterisk `*` or direct affiliate tags). When you purchase through these links, a small commission may be paid to help support open-source development and hardware prototyping—at no additional cost to you. Thank you for your support!
+> Some links in this document are affiliate links (marked with an asterisk `*`). As an Amazon Associate I earn from qualifying purchases. When you purchase through these links, a small commission may be paid to help support open-source development and hardware prototyping—at no additional cost to you. Thank you for your support!
 
 ---
 
@@ -20,14 +20,14 @@ Most core components are intentionally shared with the [DIY Sim Racing FFB Pedal
 | :--- | :--- | :---: | :--- | :--- |
 | **Control PCB** | `ControlBoard_V8` (ESP32-S3 Zero, current), `ControlBoard_V7` (ESP32-S3 Zero) or `ControlBoard_V6` (ESP32-S3 DevKit) | 1 | [JLCPCB](https://jlcpcb.com/) | [Pedal Repo PCB Files](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal) |
 | **ESP32-S3** | ESP32-S3 DevKitC-1 (for V6) or Waveshare ESP32-S3 Zero (for V7) | 1 | [Amazon*](https://amzn.to/4pjNnjq) | [AliExpress*](https://s.click.aliexpress.com/e/_c3IpHQ4P) |
-| **Integrated Servo Motor** | StepperOnline iSV57T-130S (130W, short shaft preferred) or iSV57T-180S (180W) | 1 | [StepperOnline (130S)*](https://www.omc-stepperonline.com/de/nema-23-integrierter-easy-servo-motor-130w-3000rpm-0-45nm-63-73oz-in-20-50vdc-buerstenloser-dc-servomotor-kurze-welle-isv57t-130s?tracking=6721c5865911c) | [Hardware Kit*](https://www.omc-stepperonline.com/de/hardware-paket-fuer-diy-aktivpedal-von-chris-empfohlen-von-l-atelier-mit-isv57t-130s-lkn60-23dl060-060-st-rc07-act-pdl?tracking=6721c5865911c) |
+| **Integrated Servo Motor** | StepperOnline iSV57T-130S (130W, short shaft preferred) or iSV57T-180S (180W) | 1 | [StepperOnline (130S)*](https://www.omc-stepperonline.com/de/nema-23-integrierter-easy-servo-motor-130w-3000rpm-0-45nm-63-73oz-in-20-50vdc-buerstenloser-dc-servomotor-kurze-welle-isv57t-130s?tracking=6721c5865911c) / [StepperOnline (180S)*](https://www.omc-stepperonline.com/de/nema-23-integrierter-easy-servo-motor-180w-3000rpm-0-6nm-84-98oz-in-20-50vdc-servomotor-kurze-welle-isv57t-180s?tracking=6721c5865911c) | [Hardware Kit*](https://www.omc-stepperonline.com/de/hardware-paket-fuer-diy-aktivpedal-von-chris-empfohlen-von-l-atelier-mit-isv57t-130s-lkn60-23dl060-060-st-rc07-act-pdl?tracking=6721c5865911c) |
 | **RS232 Transceiver** | SP2323 / SP3232 / MAX3232 (20×16 or SOP-16) for Modbus telemetry | 1 | [Amazon*](https://amzn.to/4e1xEBK) | [AliExpress*](https://s.click.aliexpress.com/e/_c3BQLhi9) |
-| **10 kΩ Resistor** | 1/4 W through-hole, pull-up (R3) on the SP3232 module, see [why](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal-Mechanical-Design/blob/main/Soldering_V8/SP3232_PullUp.md) | 1 | – | – |
+| **10 kΩ Resistor** | 1/4 W through-hole, pull-up (R3) on the SP3232 module, see [why](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal-Mechanical-Design/blob/main/Soldering_V8/SP3232_PullUp.md) | 1 | [Amazon (resistor set)*](https://www.amazon.de/dp/B07VDWSQBH?&linkCode=ll2&tag=chris0f25-21&linkId=0c478323327905f4cc1330d1913ee50f&gaOptInStatus=true&ref_=as_li_ss_tl) | – |
 | **Schottky Diode** | SR5100 Schottky diode (reverse-polarity & inductive kickback protection) | 1 | [Amazon*](https://amzn.to/3CmN8jR) | [AliExpress*](https://s.click.aliexpress.com/e/_DdrrsrJ) |
 | **DC Power Supply (PSU)** | 36V or 48V DC Power Supply (e.g. MeanWell LRS-350-36, ~9.7A) | 1 | [StepperOnline*](https://www.omc-stepperonline.com/de/lrs-350-36-mean-well-350w-36vdc-9-7a-115-230vac-geschlossenes-schaltnetzteil-lrs-350-36?tracking=6721c5865911c) | [MeanWell Official](https://www.meanwell.com/) |
 | **Servo Debug Port Cable** | 5-Pin female connector for iSV57 tuning/Modbus port | 1 | [Amazon*](https://amzn.to/4uXvVTZ) | [AliExpress*](https://s.click.aliexpress.com/e/_oCbioHZ) |
 | **XT30 Power Connector** | Male angled XT30 connector (board DC power input) | 1 | [Amazon*](https://amzn.to/4xkNmQ4) | [AliExpress*](https://s.click.aliexpress.com/e/_c4a68ig9) |
-| **Screw Terminals** | 2.54mm pitch screw terminals (2-pin and/or 3-pin) | 1 | [Amazon*](https://amzn.eu/d/5S0YVBn) | [AliExpress*](https://s.click.aliexpress.com/e/_c3qY4kDr) |
+| **Screw Terminals** | 2.54mm pitch screw terminals (2-pin and/or 3-pin) | 1 | [Amazon*](https://www.amazon.de/dp/B0CKYZZHT9?&linkCode=ll2&tag=chris0f25-21&linkId=8887ed5818dadcc97e87480dc2e38448&gaOptInStatus=true&ref_=as_li_ss_tl) | [AliExpress*](https://s.click.aliexpress.com/e/_c3qY4kDr) |
 | **Power Wire (AWG 18)** | Silicone insulated wire for high-current motor supply | ~0.5 m | [Amazon*](https://amzn.to/4htGLtR) | [AliExpress*](https://s.click.aliexpress.com/e/_oke6LFx) |
 | **Signal Wire (AWG 30)** | Thin flexible wire for logic, RS232 signals, and status LED | ~0.5 m | [Amazon*](https://amzn.to/4geYNz0) | [AliExpress*](https://s.click.aliexpress.com/e/_olWGFI1) |
 
@@ -82,6 +82,67 @@ For the **ControlBoard V7 / V6**, assembly for the belt tensioner is substantial
 | **M5 × 25 mm Screws** | Cylinder head socket cap screw (DIN 912), secures lower arm adapter to carriage sled | 4 | [Amazon*](https://amzn.to/4s0sBpY) | [AliExpress*](https://s.click.aliexpress.com/e/_c41gbyuD) |
 | **M8 × 45 mm Threaded Rod** | Threaded rod / pin inside lower arm adapter for tie-down loop | 2 | [Amazon*](https://amzn.to/48Iyq48) | [AliExpress*](https://s.click.aliexpress.com/e/_c35xCCtj) |
 | **3030 M5 Spring Ball Nut** | Roll-in spring ball T-slot nuts (for 8mm slot, 30-series aluminum profile) | 4 | [Amazon*](https://amzn.to/4qffsbd) | [AliExpress*](https://s.click.aliexpress.com/e/_c38nyFEZ) |
+
+---
+
+## 💶 5. Expected Costs
+
+Prices as of **29 December 2026**, in euros. Packs often contain more parts than one build needs. The columns *Single* and *Dual* show what you pay for full packs.
+
+* **Single:** one actuator on a 3060 profile with a ControlBoard V8 (this page).
+* **Dual:** the [dual channel design](Mechanical_Design_Dual_Channel.md) with two actuators.
+
+| Part | Pack size | Price per pack | Single | Dual |
+| :--- | :---: | ---: | ---: | ---: |
+| **Electronics** | | | | |
+| ControlBoard V8 (JLCPCB) | 1 | ≈ 8.00 € | 8.00 € | 16.00 € |
+| ESP32-S3 Zero | 3 | 18.88 € | 18.88 € | 18.88 € |
+| Servo iSV57T-130S | 1 | 74.46 € | 74.46 € | 148.92 € |
+| SP3232 RS232 module | 5 | 10.99 € | 10.99 € | 10.99 € |
+| 10 kΩ resistor (set) | 300 | open | open | open |
+| Power supply LRS-350-36 | 1 | 18.66 € | 18.66 € | 18.66 € |
+| Servo debug port cable | 1 | ≈ 1.00 € | 1.00 € | 2.00 € |
+| Screw terminals 2.54 mm | 50 | ≈ 11.99 € | 11.99 € | 11.99 € |
+| Power wire AWG 18 | 1 | open | open | open |
+| Signal wire AWG 30 | 1 | ≈ 5.00 € | 5.00 € | 5.00 € |
+| *Subtotal electronics* | | | *148.98 €* | *232.44 €* |
+| **Mechanics and belt** | | | | |
+| Linear module LKN60, 60 mm stroke | 1 | 88.61 € | 88.61 € | – |
+| Linear module JKK60, 150 mm stroke | 1 | 66.85 € | – | 133.70 € |
+| Shaft coupler 8 mm to 8 mm | 1 | ≈ 7.96 € | 7.96 € | 15.92 € |
+| 3060 profile, 400 mm | 1 | ≈ 9.17 € | 9.17 € | – |
+| 2040 V-slot profile, 400 mm | 1 | 5.00 € | – | 10.00 € |
+| 2020 V-slot profile, 400 mm | 4 | 19.99 € | – | 19.99 € |
+| 2020 corner bracket | 10 | 9.34 € | – | 9.34 € |
+| Ball bearing 625-2Z | 10 | ≈ 8.69 € | – | 8.69 € |
+| M12 threaded rod, 150 mm | 1 | 7.69 € | – | 7.69 € |
+| Soft tie-down loops | 2 | ≈ 6.71 € | 6.71 € | 6.71 € |
+| Sim racing harness | 1 | open | open | open |
+| *Subtotal mechanics and belt* | | | *112.45 €* | *212.04 €* |
+| **Fasteners** | | | | |
+| M4×16 screws | 25 | ≈ 11.00 € | 11.00 € | – |
+| M5×20 screws | 25 | ≈ 11.00 € | 11.00 € | 11.00 € |
+| M5×25 screws | 10 | ≈ 8.50 € | 8.50 € | – |
+| M8×45 threaded rod | 20 | ≈ 12.99 € | 12.99 € | – |
+| 3030 M5 spring ball nut | 20 | ≈ 9.70 € | 9.70 € | – |
+| M5 T-nut (20-series slot) | 50 | 7.45 € | – | 7.45 € |
+| M5×12 screws | 50 | 9.26 € | – | 9.26 € |
+| M5×16 screws | 50 | ≈ 9.82 € | – | 9.82 € |
+| M4×10 screws | 50 | 13.90 € | – | 13.90 € |
+| M8×40 screws | 10 | 8.68 € | – | 8.68 € |
+| M8×100 screws | 10 | 14.90 € | – | 14.90 € |
+| M12 nuts | 10 | 5.49 € | – | 5.49 € |
+| M3 screw and nut set | set | ≈ 9.99 € | – | 9.99 € |
+| M3 heat-set inserts | 100 | ≈ 8.99 € | – | 8.99 € |
+| *Subtotal fasteners* | | | *53.19 €* | *99.48 €* |
+| **Total without open items** | | | **≈ 315 €** | **≈ 544 €** |
+
+> [!NOTE]
+> * **≈** marks an estimate based on comparable offers or the pedal BOM. **Open** items have no reliable price yet and are not part of the total.
+> * Amazon prices come from search results and can differ from the live price. The JKK60 price is converted from 71.38 USD.
+> * **Not included:** shipping, customs and any VAT added at checkout, printing filament, and tools.
+> * **Dual:** the M5×10 screws come with the linked corner brackets. The screws for the linear modules and belt adapters are not included, because their length depends on the module.
+> * **ControlBoard V7 / V6** also need the Schottky diode (≈ 8 €) and the XT30 connector (≈ 10 €).
 
 ---
 
